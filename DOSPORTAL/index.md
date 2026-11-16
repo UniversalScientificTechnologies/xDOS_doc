@@ -43,3 +43,6 @@ Measurement campaigns allow organizations to share data with each other. A campa
 
 Access to a campaign is governed by permissions. Depending on what is granted, participants can either only view the shared data, or actively contribute to it.
 
+## Related scientific outputs
+
+  * https://indico.fjfi.cvut.cz/event/493/contributions/7238/attachments/2988/7148/DOSPORTAL_poster.pdf
