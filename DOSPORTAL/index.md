@@ -13,7 +13,7 @@ has_toc: false
 
 ## Introduction
 
-DOSPORTAL is a cloud-based dosimetry tool developed by [UST](https://www.ust.cz/), designed to facilitate the visualization and management of logs from radiation sensors. This documentation is intended for users of DOSPORTAL, frequent flyers, scientists working with ionising radiation detectors, to IT professionals responsible for institutional system integration and management. Our goal is to provide you with a tool that will enable you to leverage all the features of UST's dosimeters.
+[DOSPORTAL](https://portal.dos.ust.cz/) is a cloud-based dosimetry tool developed by [UST](https://www.ust.cz/), designed to facilitate the visualization and management of logs from radiation sensors. This documentation is intended for users of DOSPORTAL, frequent flyers, scientists working with ionising radiation detectors, to IT professionals responsible for institutional system integration and management. Our goal is to provide you with a tool that will enable you to leverage all the features of UST's dosimeters.
 
 DOSPORTAL is primarily designed for use with UST's particle detectors: [LABDOS](/labdos), [AIRDOS](/airdos), and [GEODOS](/geodos). 
 
