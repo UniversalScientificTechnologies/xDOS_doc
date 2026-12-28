@@ -689,8 +689,8 @@ $ERNG,0.05,
 ```
 
 ### `$ITIME` — integration period [MSG-ITIME] {#msg-itime}
-- **When**: once at the beginning of the file
-- **Meaning**: the nominal length of one integration block (seconds), i.e. the nominal time between consecutive `$START`/`$STOP` blocks. NaN when integration block has variable length
+- **When**: once at the beginning of the file; only if the integration block has a fixed length. A device with a variable block length must not emit this message.
+- **Meaning**: the nominal length of one integration block (seconds), i.e. the nominal time between consecutive `$START`/`$STOP` blocks.
 - **Format**:
 
 ```
@@ -702,7 +702,7 @@ $ITIME,<integration_period_s>
 
 | Field | Type | Unit | Description |
 |---|---|---|---|
-| `<integration_period_s>` | DEC, > 0 | s | Nominal length of one integration block; `NaN` if the block length is variable. |
+| `<integration_period_s>` | DEC, > 0 | s | Nominal length of one integration block. |
 
 </details>
 
@@ -758,6 +758,8 @@ $CALIB,<coef0>,<coef1>[,<coef2>[,<calibration_version>]]
 </details>
 
 How the coefficients are applied depends on the calibration methodology of the evaluating software. For an example interpretation see the DOSPORTAL [Visualization methodology](/dosportal/visualisation).
+
+**Note**: `$CALIB,0,0,0` (all coefficients zero) means that the calibration is not set in the device.
 
 - **Example**:
 
